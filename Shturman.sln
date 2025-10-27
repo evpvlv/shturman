@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shturman.App", "App\Shturman.App.csproj", "{D5A5A5B7-5B78-4768-A851-F58F73F041BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shturman.Tests", "Tests\Shturman.Tests.csproj", "{BA3BD8FA-045C-4F50-A879-DCA5C69D9F18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5A5A5B7-5B78-4768-A851-F58F73F041BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5A5A5B7-5B78-4768-A851-F58F73F041BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5A5A5B7-5B78-4768-A851-F58F73F041BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5A5A5B7-5B78-4768-A851-F58F73F041BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA3BD8FA-045C-4F50-A879-DCA5C69D9F18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA3BD8FA-045C-4F50-A879-DCA5C69D9F18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA3BD8FA-045C-4F50-A879-DCA5C69D9F18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA3BD8FA-045C-4F50-A879-DCA5C69D9F18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
